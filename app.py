@@ -18,7 +18,7 @@ gastos = gastos[gastos['Entidad'] == ent]
 
 fig = px.treemap(
     gastos,
-    path=[px.Constant('Obligaciones')] + [f"col_{i}" for i in range(1, 7)],
+    path=[px.Constant('Obligaciones')] + [f"col_{i}" for i in range(1, 11)],
     values='Obligaciones')
 
 st.plotly_chart(fig)
